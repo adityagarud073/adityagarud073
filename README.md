@@ -44,8 +44,6 @@ My approach to software development is simple: understand the problem, design th
 - 🎨 Frontend: React.js, TypeScript, JavaScript
 - 🗄️ Databases: Microsoft SQL Server, PostgreSQL, MySQL
 - 🔐 Concepts: REST APIs, JWT Authentication, RBAC, Entity Framework Core
-- 🚀 Currently Exploring: Python, Data Structures & Algorithms, System Design
-- 🤖 Long-Term Interest: Artificial Intelligence, Machine Learning & Generative AI
 - 🏏 Beyond Coding: Cricket, teamwork, and continuous learning
 
 ---
