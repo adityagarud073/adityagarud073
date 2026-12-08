@@ -22,7 +22,7 @@
 
 ### 🚀 About My Work
 
-- 🔭 **Currently Building:** **TaskFlow** — a full-stack task and workflow manager engineered with .NET Web API, PostgreSQL, and React + TypeScript
+- 🔭 **Currently Building:** **TaskFlow** — a full-stack task and workflow manager engineered with .NET Web API, MS SQL Server, and React + TypeScript
 - 🌱 **Currently Exploring:** **Docker containers, Redis caching strategies, and clean API architectures**
 - 🛠️ **Featured Builds:** **YantraSetu** (Farm Equipment Rental Platform built with ASP.NET Core Web API, **MS SQL Server**, EF Core & React) & **Career Connect** (Full-Stack Job Portal)
 - 💬 **Ask Me About:** **C#, ASP.NET Core Web API, Entity Framework Core, React.js, TypeScript, and MS SQL Server**
@@ -65,23 +65,18 @@
 
 ---
 
-### 📊 GitHub Analytics
+### 🧩 Featured Builds & Architecture Highlights
 
-<div align="center">
-  <!-- Full-Width Contribution Activity Wave Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityagarud073&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Aditya's Contribution Graph" />
-  
-  <br/>
+| Project | Core Problem Solved | Tech Stack |
+| :--- | :--- | :--- |
+| **[YantraSetu](https://github.com/adityagarud073)** | Multi-role farm equipment & operator rental system with SQL transaction-backed date-overlap prevention and automated fee/deposit logic. | `ASP.NET Core Web API` `MS SQL Server` `EF Core` `React + TS` `JWT` |
+| **[TaskFlow](https://github.com/adityagarud073)** | Clean RESTful workflow tracker designed with structured API validation, secure JWT auth, and responsive React state handling. | `.NET Web API` `PostgreSQL` `React.js` `TypeScript` `Bootstrap` |
+| **[Career Connect](https://github.com/adityagarud073)** | Dual-portal hiring platform for Candidates & Recruiters featuring session auth, resume file handling, and duplicate-application checks. | `ASP.NET Core MVC` `MySQL` `EF Core` `Bootstrap` |
 
-  <!-- Equal Full-Row Split for Streak & Top Languages -->
-  <table width="100%">
-    <tr>
-      <td width="55%" align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityagarud073&theme=tokyonight&hide_border=true" width="100%" alt="Aditya's GitHub Streak" />
-      </td>
-      <td width="45%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityagarud073&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-</div>
+---
+
+### 💡 How I Approach Engineering
+
+- **Data Integrity First:** Using database transactions, proper indexing, and strict validation so edge cases (like double-bookings or duplicate entries) are stopped at the root.
+- **Security by Design:** Implementing clean JWT authentication and Role-Based Access Control (RBAC) rather than treating permissions as an afterthought.
+- **Predictable APIs & Maintainable UI:** Writing consistent HTTP response contracts on the backend and strongly-typed TypeScript components on the frontend so scaling features stays smooth.
