@@ -23,18 +23,16 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Aditya Garud**, a Software Engineer specializing in **.NET Full Stack Development**, with professional experience at **Capgemini**.
+Hi there, I'm Aditya Garud ! 👋
 
-I enjoy designing backend systems, developing RESTful APIs, working with relational databases, and building responsive web applications.
+As a Software Engineer specializing in **.NET Full Stack Development** with professional experience at **Capgemini**, I’m dedicated to building scalable backend APIs and smooth, responsive web applications. Welcome to my GitHub!
 
-My approach to software development is simple: understand the problem, design the solution, write clean code, and continuously improve.
-
-- 💼 Professional Experience: Software Engineer at Capgemini
-- 💻 Backend: C#, .NET, ASP.NET Core Web API
-- 🎨 Frontend: React.js, TypeScript, JavaScript
-- 🗄️ Databases: Microsoft SQL Server, PostgreSQL, MySQL
-- 🔐 Concepts: REST APIs, JWT Authentication, RBAC, Entity Framework Core
-- 🏏 Beyond Coding: Cricket, teamwork, and continuous learning
+- 💼 **Experience:** Software Engineer at Capgemini (.NET Core + React)
+- 🔭 **Right now:** Focused on building full-stack applications with **C#, ASP.NET Core Web API** on the backend and **React.js + TypeScript** on the frontend.
+- 🌱 **Deepening my understanding of:** System design, Redis caching, Docker containerization, and database performance optimization.
+- 🤝 **Open to:** Immediate Software Engineer / .NET Full Stack Developer opportunities and collaborative full-stack projects.
+- 💬 **Ask me about:** RESTful API architecture, JWT Authentication, Role-Based Access Control (RBAC), Entity Framework Core, or SQL Server/PostgreSQL.
+- ⚡ **Beyond coding:** Cricket has taught me teamwork, discipline, and decision-making under pressure.
 
 ---
 
