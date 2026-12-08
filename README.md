@@ -31,7 +31,7 @@ As a Software Engineer specializing in **.NET Full Stack Development** with prof
 - 🔭 **Right now:** Focused on building full-stack applications with **C#, ASP.NET Core Web API** on the backend and **React.js + TypeScript** on the frontend.
 - 🌱 **Deepening my understanding of:** System design, Redis caching, Docker containerization, and database performance optimization.
 - 🤝 **Open to:** Immediate Software Engineer / .NET Full Stack Developer opportunities and collaborative full-stack projects.
-- 💬 **Ask me about:** RESTful API architecture, JWT Authentication, Role-Based Access Control (RBAC), Entity Framework Core, or SQL Server/PostgreSQL.
+- 💬 **Ask me about:** RESTful API architecture, JWT Authentication, Role-Based Access Control (RBAC), Entity Framework Core, or SQL Server/MySQL.
 - ⚡ **Beyond coding:** Cricket has taught me teamwork, discipline, and decision-making under pressure.
 
 ---
