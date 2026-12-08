@@ -24,7 +24,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Applications;Developing+Modern+Full+Stack+Solutions;Exploring+System+Design+%26+DSA;Learning+Python+and+Future+AI%2FML" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Applications;Developing+Modern+Full+Stack+Solutions" alt="Typing SVG"/>
 </a>
 
 </div>
