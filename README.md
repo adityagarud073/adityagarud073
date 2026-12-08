@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Aditya%20Garud&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20.NET%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
+# Hi, I'm Aditya Garud
+### .NET Full Stack Developer (.NET Core + React)
 
 <a href="https://adityagarud073.netlify.app">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
@@ -16,16 +16,6 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=adityagarud073&label=PROFILE%20VIEWS&color=0E75B6&style=flat-square" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Applications;Developing+Modern+Full+Stack+Solutions" alt="Typing SVG"/>
-</a>
 
 </div>
 
