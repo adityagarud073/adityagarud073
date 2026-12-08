@@ -1,73 +1,219 @@
+
 <div align="center">
 
-# Hi 👋, I'm Aditya Garud
-### Software Engineer (.NET Full Stack) • Capgemini
-#### Pune, Maharashtra, India
+<!-- HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Aditya%20Garud&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20.NET%20Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adityagarud073&label=PROFILE%20VIEWS&color=7AA2F7&style=for-the-badge" alt="Profile Views" />
-  <a href="https://adityagarud073.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-1A1B26?style=for-the-badge&logo=vercel&logoColor=7AA2F7" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/aditya-garud-732002ag" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:adityagarud0732@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+<a href="https://adityagarud073.netlify.app">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/aditya-garud-732002ag">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:adityagarud0732@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=adityagarud073&label=PROFILE%20VIEWS&color=0E75B6&style=flat-square" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Applications;Developing+Modern+Full+Stack+Solutions;Exploring+System+Design+%26+DSA;Learning+Python+and+Future+AI%2FML" alt="Typing SVG"/>
+</a>
 
 </div>
 
 ---
 
-### 🚀 About My Work
+## 👨‍💻 About Me
 
-- 🔭 **Currently Building:** **TaskFlow** — a task and workflow manager built with .NET Web API, PostgreSQL, and React + TypeScript
-- 🌱 **Currently Exploring:** **Docker containers, Redis caching, and scalable API workflows**
-- 🛠️ **Featured Builds:** **YantraSetu** (Farm Equipment Rental Platform built with ASP.NET Core Web API, **MS SQL Server**, EF Core & React) & **Career Connect** (Full-Stack Job Portal)
-- 💬 **Ask Me About:** **C#, ASP.NET Core Web API, Entity Framework Core, React.js, TypeScript, and MS SQL Server**
-- 📫 **Reach Me At:** **[adityagarud0732@gmail.com](mailto:adityagarud0732@gmail.com)**
+Hello! I'm **Aditya Garud**, a Software Engineer specializing in **.NET Full Stack Development**, with professional experience at **Capgemini**.
 
----
+I enjoy designing backend systems, developing RESTful APIs, working with relational databases, and building responsive web applications.
 
-### 🛠️ Tech Stack & Tools
+My approach to software development is simple: understand the problem, design the solution, write clean code, and continuously improve.
 
-**Backend & Databases**
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Web API" />
-  <img src="https://img.shields.io/badge/MS%20SQL%20Server-CC292B?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</p>
-
-**Frontend & UI**
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
-
-**DevOps, Caching & Testing**
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
-</p>
+- 💼 Professional Experience: Software Engineer at Capgemini
+- 💻 Backend: C#, .NET, ASP.NET Core Web API
+- 🎨 Frontend: React.js, TypeScript, JavaScript
+- 🗄️ Databases: Microsoft SQL Server, PostgreSQL, MySQL
+- 🔐 Concepts: REST APIs, JWT Authentication, RBAC, Entity Framework Core
+- 🚀 Currently Exploring: Python, Data Structures & Algorithms, System Design
+- 🤖 Long-Term Interest: Artificial Intelligence, Machine Learning & Generative AI
+- 🏏 Beyond Coding: Cricket, teamwork, and continuous learning
 
 ---
 
-### 🏏 Beyond the Code: Match Scorecard
+## 🛠️ Tech Stack & Technologies
 
-- **6️⃣ Clean Sixers:** Shipping a zero-bug API deployment on a Friday evening without touching hotfixes.
-- **🎯 Nail-Biting Yorkers:** Tracking down sneaky production edge cases and SQL query bottlenecks before they cross the boundary.
-- **🤝 Match-Winning Partnerships:** Team cricket on weekends and smooth frontend-backend syncs on weekdays.
-- **⚡ Current Form:** Always up for a good tech discussion, open-source collaboration, or a quick game of cricket/volleyball.
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet" />
+</p>
+
+<img src="https://img.shields.io/badge/ASP.NET%20Core-Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Entity%20Framework-Core-512BD4?style=flat-square"/>
+<img src="https://img.shields.io/badge/LINQ-Querying-512BD4?style=flat-square"/>
+<img src="https://img.shields.io/badge/JWT-Authentication-black?style=flat-square"/>
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap" />
+</p>
+
+### Databases & Caching
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+</p>
+
+<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+
+### Tools & Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,visualstudio,vscode" />
+</p>
+
+### Currently Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,pytorch" />
+</p>
+
+- Python Programming
+- Data Structures & Algorithms
+- System Design & Software Architecture
+- Machine Learning Fundamentals
+- Generative AI
+
+---
+
+## 🚀 Featured Projects
+
+### 01. YantraSetu – Farm Equipment Rental Platform
+
+A full-stack application concept designed to connect farmers with agricultural equipment owners and simplify equipment rental management.
+
+**Technology Stack**
+
+`C#` `ASP.NET Core Web API` `EF Core` `MS SQL Server` `React` `TypeScript`
+
+**Key Features**
+- Farmer and equipment operator management
+- Equipment discovery and availability tracking
+- Rental booking management
+- Role-based access control
+- Transaction-based booking consistency
+
+🔗 **Repository:** [YantraSetu](https://github.com/adityagarud073)
+
+---
+
+### 02. TaskFlow – Task & Workflow Management
+
+A task management application designed to organize users, tasks, and workflows through a structured backend and modern frontend.
+
+**Technology Stack**
+
+`ASP.NET Core Web API` `C#` `PostgreSQL` `React` `TypeScript`
+
+**Key Features**
+- User management
+- Task creation and management
+- RESTful CRUD operations
+- JWT authentication
+- Role-based authorization
+
+🔗 **Repository:** [TaskFlow](https://github.com/adityagarud073)
+
+---
+
+### 03. Career Connect – Job Portal
+
+A full-stack job portal concept designed to simplify job discovery and application management for candidates and recruiters.
+
+**Technology Stack**
+
+`C#` `ASP.NET Core` `React` `TypeScript` `SQL`
+
+**Key Features**
+- Job listing and discovery
+- Candidate and recruiter workflows
+- Job application management
+- Role-based functionality
+
+🔗 **Repository:** [Career Connect](https://github.com/adityagarud073)
+
+---
+
+## 🧠 Areas of Interest
+
+| Area | Focus |
+|---|---|
+| Backend Engineering | ASP.NET Core, REST API Development |
+| Full Stack Development | React, TypeScript, .NET |
+| Database Engineering | SQL Server, PostgreSQL, Query Optimization |
+| Problem Solving | Python, DSA, Algorithms |
+| System Design | Architecture, Scalability, Caching |
+| Artificial Intelligence | Machine Learning, Generative AI |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=adityagarud073&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityagarud073&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=adityagarud073&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 Professional Highlights
+
+- Software Engineering experience at Capgemini.
+- Received the **Capgemini WOW Award** for performance and contribution.
+- Experience working with healthcare application development.
+- Interested in scalable backend development and full-stack application architecture.
+
+---
+
+## 🏏 Beyond the Code
+
+Cricket has taught me discipline, consistency, teamwork, and decision-making under pressure.
+
+I bring the same mindset into software engineering: stay curious, keep learning, solve problems, and improve with every iteration.
+
+---
+
+<div align="center">
+
+### 💡 My Development Philosophy
+
+**"Don't just write code. Understand the problem, design the solution, and build something meaningful."**
+
+<br/>
+
+<a href="https://adityagarud073.netlify.app">
+  <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer" width="100%"/>
+
+</div>
