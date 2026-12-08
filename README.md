@@ -1,67 +1,73 @@
-### Hello, I'm Aditya Garud 👋
+<div align="center">
 
-I'm a Full Stack Developer based in Pune, India, working primarily with the **.NET ecosystem** and **React**. I enjoy building clean, reliable web applications—from designing structured backend APIs to crafting simple, responsive user interfaces.
+# Hi 👋, I'm Aditya Garud
+### Full Stack Developer (.NET Core + React) from Pune, India
 
-<p align="left">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adityagarud073&label=PROFILE%20VIEWS&color=7AA2F7&style=for-the-badge" alt="Profile Views" />
   <a href="https://adityagarud073.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-1A1B26?style=for-the-badge&logo=vercel&logoColor=7AA2F7" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/aditya-garud-732002ag" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:adityagarud0732@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=adityagarud073&label=Profile%20Views&color=2EA44F&style=flat-square" alt="Profile Views" />
 </p>
 
----
-
-### What I Focus On
-
-- **Backend Engineering:** Building clean RESTful APIs and business logic using **C#, ASP.NET Core Web API, Entity Framework Core,** and **LINQ**.
-- **Frontend Craft:** Developing responsive, component-driven interfaces with **React.js, TypeScript, JavaScript (ES6+),** and **Bootstrap**.
-- **Data & Performance:** Working with **MS SQL Server, MySQL, PostgreSQL,** alongside **Redis** caching and **Docker** containers.
-- **Application Security:** Implementing **JWT Authentication** and **Role-Based Access Control (RBAC)** for protected workflows.
+</div>
 
 ---
 
-### Featured Personal Builds
+### 🚀 About My Work
 
-- **[YantraSetu](https://github.com/adityagarud073)** — A farm equipment and operator rental platform with role-based access for admins, owners, and farmers, featuring SQL transaction-backed overlap checks and automated fee calculations.
-- **[TaskFlow](https://github.com/adityagarud073)** — A full-stack task and workflow management application built with .NET Web API, PostgreSQL, and React + TypeScript.
-- **[Career Connect](https://github.com/adityagarud073)** — A job portal with dedicated candidate and recruiter dashboards, session authentication, and resume upload workflows.
-- **[Room Reserve Pro](https://github.com/adityagarud073)** — A hotel booking and room management system developed with ASP.NET Core MVC and SQL Server.
+- 🔭 **Currently Building:** **TaskFlow** — a full-stack task and workflow manager engineered with .NET Web API, PostgreSQL, and React + TypeScript
+- 🌱 **Currently Exploring:** **Docker containers, Redis caching strategies, and clean API architectures**
+- 🛠️ **Featured Builds:** **YantraSetu** (Farm Equipment Rental Platform) & **Career Connect** (Full-Stack Job Portal)
+- 💬 **Ask Me About:** **C#, ASP.NET Core Web API, Entity Framework Core, React.js, TypeScript, and SQL**
+- 🏏 **Fun Fact:** **I treat backend architecture just like setting a cricket field—every API endpoint needs the right placement, solid defense, and zero gaps.**
+- 📫 **Reach Me At:** **[adityagarud0732@gmail.com](mailto:adityagarud0732@gmail.com)**
 
 ---
 
-### Core Stack
+### 🛠️ Tech Stack & Tools
 
+**Backend & Databases**
 <p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Core" />
-  <img src="https://img.shields.io/badge/ASP.NET%20Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Web API" />
-  <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC292B?style=flat-square&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Web API" />
+  <img src="https://img.shields.io/badge/MS%20SQL%20Server-CC292B?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
----
-
-### Beyond the Code
-
-- **Cricket & Teamwork:** Whether it's setting field placements on a cricket ground or structuring backend architecture, I enjoy strategy, consistency, and building strong partnerships.
-- **Always Open to Collaborate:** Feel free to explore my repositories, share feedback, or reach out via [LinkedIn](https://www.linkedin.com/in/aditya-garud-732002ag) or [Email](mailto:adityagarud0732@gmail.com).
-
----
-
+**Frontend & UI**
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityagarud073&show_icons=true&theme=transparent&hide_border=true&title_color=2EA44F&icon_color=2EA44F" height="150" alt="GitHub Stats" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
+
+**DevOps, Caching & Testing**
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adityagarud073&show_icons=true&theme=tokyonight&hide_border=true" alt="Aditya's GitHub stats" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityagarud073&theme=tokyonight&hide_border=true" alt="Aditya's GitHub streak" height="165" />
+</div>
