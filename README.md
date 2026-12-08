@@ -52,33 +52,31 @@ My approach to software development is simple: understand the problem, design th
 
 ### Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=cs,dotnet" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" height="32" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-Web%20API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Entity%20Framework-Core-512BD4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LINQ-Querying-512BD4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge"/>
 </p>
-
-<img src="https://img.shields.io/badge/ASP.NET%20Core-Web%20API-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Entity%20Framework-Core-512BD4?style=flat-square"/>
-<img src="https://img.shields.io/badge/LINQ-Querying-512BD4?style=flat-square"/>
-<img src="https://img.shields.io/badge/JWT-Authentication-black?style=flat-square"/>
 
 ### Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap" height="32" />
 </p>
 
 ### Databases & Caching
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" height="32" />
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 </p>
-
-<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
 
 ### Tools & Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,visualstudio,vscode" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,visualstudio,vscode" height="32" />
 </p>
 
 ---
