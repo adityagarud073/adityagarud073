@@ -24,8 +24,8 @@
 
 - 🔭 **Currently Building:** **TaskFlow** — a full-stack task and workflow manager engineered with .NET Web API, PostgreSQL, and React + TypeScript
 - 🌱 **Currently Exploring:** **Docker containers, Redis caching strategies, and clean API architectures**
-- 🛠️ **Featured Builds:** **YantraSetu** (Farm Equipment Rental Platform) & **Career Connect** (Full-Stack Job Portal)
-- 💬 **Ask Me About:** **C#, ASP.NET Core Web API, Entity Framework Core, React.js, TypeScript, and SQL**
+- 🛠️ **Featured Builds:** **YantraSetu** (Farm Equipment Rental Platform built with ASP.NET Core Web API, **MS SQL Server**, EF Core & React) & **Career Connect** (Full-Stack Job Portal)
+- 💬 **Ask Me About:** **C#, ASP.NET Core Web API, Entity Framework Core, React.js, TypeScript, and MS SQL Server**
 - 🏏 **Fun Fact:** **I treat backend architecture just like setting a cricket field—every API endpoint needs the right placement, solid defense, and zero gaps.**
 - 📫 **Reach Me At:** **[adityagarud0732@gmail.com](mailto:adityagarud0732@gmail.com)**
 
@@ -68,6 +68,20 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityagarud073&show_icons=true&theme=tokyonight&hide_border=true" alt="Aditya's GitHub stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityagarud073&theme=tokyonight&hide_border=true" alt="Aditya's GitHub streak" height="165" />
+  <!-- Full-Width Contribution Activity Wave Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityagarud073&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Aditya's Contribution Graph" />
+  
+  <br/>
+
+  <!-- Equal Full-Row Split for Streak & Top Languages -->
+  <table width="100%">
+    <tr>
+      <td width="55%" align="center">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityagarud073&theme=tokyonight&hide_border=true" width="100%" alt="Aditya's GitHub Streak" />
+      </td>
+      <td width="45%" align="center">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityagarud073&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
 </div>
