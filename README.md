@@ -1,7 +1,8 @@
 <div align="center">
 
 # Hi 👋, I'm Aditya Garud
-### Full Stack Developer (.NET Core + React) from Pune, India
+### Software Engineer (.NET Full Stack) • Capgemini
+#### Pune, Maharashtra, India
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=adityagarud073&label=PROFILE%20VIEWS&color=7AA2F7&style=for-the-badge" alt="Profile Views" />
@@ -22,11 +23,10 @@
 
 ### 🚀 About My Work
 
-- 🔭 **Currently Building:** **TaskFlow** — a full-stack task and workflow manager engineered with .NET Web API, MS SQL Server, and React + TypeScript
-- 🌱 **Currently Exploring:** **Docker containers, Redis caching strategies, and clean API architectures**
+- 🔭 **Currently Building:** **TaskFlow** — a task and workflow manager built with .NET Web API, PostgreSQL, and React + TypeScript
+- 🌱 **Currently Exploring:** **Docker containers, Redis caching, and scalable API workflows**
 - 🛠️ **Featured Builds:** **YantraSetu** (Farm Equipment Rental Platform built with ASP.NET Core Web API, **MS SQL Server**, EF Core & React) & **Career Connect** (Full-Stack Job Portal)
 - 💬 **Ask Me About:** **C#, ASP.NET Core Web API, Entity Framework Core, React.js, TypeScript, and MS SQL Server**
-- 🏏 **Fun Fact:** **I treat backend architecture just like setting a cricket field—every API endpoint needs the right placement, solid defense, and zero gaps.**
 - 📫 **Reach Me At:** **[adityagarud0732@gmail.com](mailto:adityagarud0732@gmail.com)**
 
 ---
@@ -65,18 +65,9 @@
 
 ---
 
-### 🧩 Featured Builds & Architecture Highlights
+### 🏏 Beyond the Code: Match Scorecard
 
-| Project | Core Problem Solved | Tech Stack |
-| :--- | :--- | :--- |
-| **[YantraSetu](https://github.com/adityagarud073)** | Multi-role farm equipment & operator rental system with SQL transaction-backed date-overlap prevention and automated fee/deposit logic. | `ASP.NET Core Web API` `MS SQL Server` `EF Core` `React + TS` `JWT` |
-| **[TaskFlow](https://github.com/adityagarud073)** | Clean RESTful workflow tracker designed with structured API validation, secure JWT auth, and responsive React state handling. | `.NET Web API` `PostgreSQL` `React.js` `TypeScript` `Bootstrap` |
-| **[Career Connect](https://github.com/adityagarud073)** | Dual-portal hiring platform for Candidates & Recruiters featuring session auth, resume file handling, and duplicate-application checks. | `ASP.NET Core MVC` `MySQL` `EF Core` `Bootstrap` |
-
----
-
-### 💡 How I Approach Engineering
-
-- **Data Integrity First:** Using database transactions, proper indexing, and strict validation so edge cases (like double-bookings or duplicate entries) are stopped at the root.
-- **Security by Design:** Implementing clean JWT authentication and Role-Based Access Control (RBAC) rather than treating permissions as an afterthought.
-- **Predictable APIs & Maintainable UI:** Writing consistent HTTP response contracts on the backend and strongly-typed TypeScript components on the frontend so scaling features stays smooth.
+- **6️⃣ Clean Sixers:** Shipping a zero-bug API deployment on a Friday evening without touching hotfixes.
+- **🎯 Nail-Biting Yorkers:** Tracking down sneaky production edge cases and SQL query bottlenecks before they cross the boundary.
+- **🤝 Match-Winning Partnerships:** Team cricket on weekends and smooth frontend-backend syncs on weekdays.
+- **⚡ Current Form:** Always up for a good tech discussion, open-source collaboration, or a quick game of cricket/volleyball.
